@@ -35,7 +35,7 @@
 >
 > I build web apps, Android apps, AI voice agents and automation workflows for businesses, from first idea to a working product.
 
-This repo is the source for my personal portfolio: a **3D, interactive, single-page experience** with a particle scene, tilt cards, a custom cursor glow, scroll-driven animations, and a detail page for every project.
+This repo is the source for my personal portfolio: a **3D, interactive, single-page experience** with a liquid 3D orb that reshapes itself as you scroll, tilt cards, a custom cursor glow, scroll-driven animations, and a detail page for every project.
 
 <div align="center">
 
@@ -52,7 +52,7 @@ This repo is the source for my personal portfolio: a **3D, interactive, single-p
 <td width="50%" valign="top">
 
 ### 🌌 Immersive 3D
-Real-time **Three.js particle field** behind the hero, plus **3D tilt cards** that follow your cursor.
+A **liquid chrome AI orb** drawn with custom Three.js shaders. As you scroll it morphs into a ring, a crystal, a sound-wave ribbon and ferrofluid spikes. It reaches toward your cursor and ripples each time the hero "speaks" a new word. Plus **3D tilt cards** that follow your cursor.
 
 ### 🎬 Motion everywhere
 **Framer Motion** intro overlay, scroll fades, and a glowing custom cursor that makes the page feel alive.
@@ -117,7 +117,7 @@ portfolio/
 │   └── contact.ts          # Vercel serverless fn → Resend email
 ├── public/                 # favicon, résumé, sitemap, robots
 ├── src/
-│   ├── components/         # ParticleScene, TiltCard, CursorGlow, IntroOverlay…
+│   ├── components/         # OrbScene, TiltCard, CursorGlow, IntroOverlay…
 │   ├── sections/           # Hero, About, Skills, Projects, Experience, Contact
 │   ├── pages/              # Home, ProjectDetail, 404
 │   ├── data/               # profile, projects, skills, experience  ← edit content here

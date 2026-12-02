@@ -9,9 +9,7 @@ import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { ProjectDetailPage } from '@/pages/ProjectDetailPage';
 
-const ParticleScene = lazy(() =>
-  import('@/components/ParticleScene').then((m) => ({ default: m.ParticleScene })),
-);
+const OrbScene = lazy(() => import('@/components/OrbScene').then((m) => ({ default: m.OrbScene })));
 
 export function App() {
   return (
@@ -27,7 +25,7 @@ export function App() {
 
           <IntroOverlay />
           <Suspense fallback={null}>
-            <ParticleScene />
+            <OrbScene />
           </Suspense>
           <CursorGlow />
 

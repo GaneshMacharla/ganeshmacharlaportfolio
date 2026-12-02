@@ -233,6 +233,36 @@ html.custom-cursor [contenteditable='true'] {
   margin: -13px 0 0 -13px;
 }
 
+/* static stand-in for the 3D orb when WebGL is unavailable */
+.orb-fallback {
+  position: absolute;
+  top: 50%;
+  right: max(4vw, calc(50vw - 34rem));
+  width: min(34vw, 30rem);
+  aspect-ratio: 1;
+  border-radius: 9999px;
+  transform: translateY(-50%);
+  opacity: 0.85;
+  background:
+    radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.75) 0, rgba(255, 255, 255, 0) 10%),
+    radial-gradient(circle at 72% 74%, rgba(232, 121, 249, 0.5), transparent 45%),
+    radial-gradient(circle at 24% 68%, rgba(34, 211, 238, 0.45), transparent 50%),
+    radial-gradient(circle at 50% 50%, #1e1b4b 0%, #0b0d1a 72%);
+  box-shadow:
+    0 0 120px 10px rgba(99, 102, 241, 0.22),
+    inset -24px -32px 80px rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 1023px) {
+  .orb-fallback {
+    top: 22svh;
+    right: auto;
+    left: 50%;
+    width: min(52vw, 18rem);
+    transform: translate(-50%, -50%);
+  }
+}
+
 /* lifts card content toward the viewer when tilted */
 .tilt-pop {
   transform: translateZ(40px);

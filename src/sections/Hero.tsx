@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, ArrowDown, Download } from 'lucide-react';
 import { GitHubIcon, LinkedInIcon } from '@/components/BrandIcons';
+import { signalOrbSpeak } from '@/components/orbSignal';
 import { profile } from '@/data/profile';
 import { projects } from '@/data/projects';
 
@@ -29,7 +30,11 @@ export function Hero() {
   const [serviceIdx, setServiceIdx] = useState(0);
 
   useEffect(() => {
-    const id = window.setInterval(() => setServiceIdx((i) => (i + 1) % SERVICES.length), 2200);
+    const id = window.setInterval(() => {
+      setServiceIdx((i) => (i + 1) % SERVICES.length);
+      // the 3D orb "says" each new word with a ripple
+      signalOrbSpeak();
+    }, 2200);
     return () => window.clearInterval(id);
   }, []);
 
